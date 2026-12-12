@@ -13,9 +13,7 @@ export type BankLedgerEntryType = "BORROW" | "INTEREST" | "REPAYMENT";
 export type PlayingIncomeMatchResult = "WIN" | "LOSS";
 export type PoroSpawnStatus = "ACTIVE" | "CLAIMED" | "EXPIRED";
 export type UserWealthSnapshotSource =
-  | "ONBOARDING"
-  | "MARKET_UPDATE"
-  | "CREDIT_ACTION";
+  "ONBOARDING" | "MARKET_UPDATE" | "CREDIT_ACTION";
 
 export interface UserResponse {
   id: number;
