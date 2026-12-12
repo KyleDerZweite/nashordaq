@@ -10,7 +10,7 @@ dependencies = [
     "httpx>=0.28.1",
     "pydantic>=2.12.5",
     "pydantic-settings>=2.13.1",
-    "sqlalchemy>=2.0.46",
+    "sqlalchemy[asyncio]>=2.1.6",
     "uvicorn>=0.41.0",
 ]
 
@@ -25,3 +25,4 @@ dev = [
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
